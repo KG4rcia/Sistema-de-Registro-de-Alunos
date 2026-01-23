@@ -83,14 +83,14 @@ for col in list_header:
 global imagem, imagem_string, l_imagem
 
 # Abrinco imagem
-app_lg = Image.open('logo.png')
+app_lg = Image.open('Imagens/logo.png')
 app_lg = app_lg.resize((50,50))
 app_lg = ImageTk.PhotoImage(app_lg)
 app_logo = Label(frame_logo, image=app_lg, text=' Sistema de Registro de Alunos', width=850, compound=LEFT, anchor=NW, font=('Verdana 15'), bg=co6, fg=co1)
 app_logo.place(x=5, y=0)
 
 # Abrindo imagem inicial
-imagem = Image.open('pessoa.png')
+imagem = Image.open('Imagens/pessoa.png')
 imagem = imagem.resize((130,130))
 imagem = ImageTk.PhotoImage(imagem)
 l_imagem = Label(frame_detalhes, image=imagem, bg=co1, fg=co4)
@@ -330,19 +330,19 @@ botao_procurar = Button(frame_procurar, command=procurar, text="Procurar", width
 botao_procurar.grid(row=1, column=1, pady=10, padx=0, sticky=NSEW)
 
 # botões
-app_img_adicionar = Image.open('add.png')
+app_img_adicionar = Image.open('Imagens/add.png')
 app_img_adicionar = app_img_adicionar.resize((25,25))
 app_img_adicionar = ImageTk.PhotoImage(app_img_adicionar)
 app_adicionar = Button(frame_botoes, image=app_img_adicionar, command=adicionar, relief=GROOVE, text=" Adicionar", width=100, compound=LEFT, overrelief=RIDGE, font=('Iyv 11'), bg=co1, fg=co0)
 app_adicionar.grid(row=1, column=0, pady=5, padx=10, sticky=NSEW)
 
-app_img_atualizar = Image.open('update.png')
+app_img_atualizar = Image.open('Imagens/update.png')
 app_img_atualizar = app_img_atualizar.resize((25,25))
 app_img_atualizar = ImageTk.PhotoImage(app_img_atualizar)
 app_atualizar = Button(frame_botoes, command=atualizar, image=app_img_atualizar, relief=GROOVE, text=" Atualizar", width=100, compound=LEFT, overrelief=RIDGE, font=('Iyv 11'), bg=co1, fg=co0)
 app_atualizar.grid(row=2, column=0, pady=5, padx=10, sticky=NSEW)
 
-app_img_deletar = Image.open('lixeira.png')
+app_img_deletar = Image.open('Imagens/lixeira.png')
 app_img_deletar = app_img_deletar.resize((25,25))
 app_img_deletar = ImageTk.PhotoImage(app_img_deletar)
 app_deletar = Button(frame_botoes, command=deletar, image=app_img_deletar, relief=GROOVE, text=" Deleter", width=100, compound=LEFT, overrelief=RIDGE, font=('Iyv 11'), bg=co1, fg=co0)
